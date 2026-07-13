@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g_pediatrics" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="24" fill="url(#g_pediatrics)"/>
+  
+        <circle cx="85" cy="80" r="22" fill="#FFFFFF" opacity="0.9"/>
+        <circle cx="120" cy="90" r="16" fill="#FFFFFF" opacity="0.75"/>
+        <path d="M60 140 q25 -30 50 0" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+        <path d="M105 140 q15 -20 30 0" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <circle cx="100" cy="45" r="8" fill="#FCE7F3"/>
+    
+</svg>

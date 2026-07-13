@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shiva Ji Clinic | Trusted Healthcare for Your Family</title>
+  <meta name="description" content="Shiva Ji Clinic offers professional, affordable, and compassionate medical care with experienced doctors, 24/7 emergency support, and advanced diagnostics.">
+  <meta name="keywords" content="Shiva Ji Clinic, hospital, medical center, healthcare, general medicine, pediatrics, doctors appointment">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar d-none d-lg-block">
+    <div class="container topbar-content">
+      <div class="topbar-info">
+        <span><i class="fa-solid fa-phone"></i> Emergency Hotline: <strong>+91 98765 43210</strong></span>
+        <span><i class="fa-solid fa-clock"></i> Working Hours: Mon - Sat: 8:00 AM - 9:00 PM | Sun: Emergency Only</span>
+        <span><i class="fa-solid fa-location-dot"></i> Civil Lines, MG Road, New Delhi</span>
+      </div>
+      <div class="topbar-social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-clinic" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="brand-logo-icon">
+          <i class="fa-solid fa-hospital-user"></i>
+        </div>
+        <div>
+          Shiva Ji <span class="brand-text-accent">Clinic</span>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="doctors.html">Doctors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <button type="button" class="btn btn-custom btn-primary-medical" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+              <i class="fa-regular fa-calendar-check"></i> Book Appointment
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" id="heroSection">
+    <div class="hero-bg-shapes"></div>
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-animate="fade-left">
+          <span class="badge-pill-custom">
+            <i class="fa-solid fa-heart-pulse"></i> Premier Healthcare Center
+          </span>
+          <h1 class="hero-title">
+            Trusted Healthcare for Your Family
+          </h1>
+          <div class="hero-subheading">
+            <span>Experienced Doctors</span>
+            <span class="divider">|</span>
+            <span>Quality Treatment</span>
+            <span class="divider">|</span>
+            <span>Affordable Care</span>
+          </div>
+          <p class="text-muted mb-4 fs-5">
+            At Shiva Ji Clinic, we combine modern medical diagnostic systems with compassionate, patient-first treatment to safeguard the well-being of you and your loved ones.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-custom btn-green-medical" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+              <i class="fa-solid fa-calendar-plus"></i> Book Appointment
+            </button>
+            <a href="tel:+919876543210" class="btn btn-custom btn-outline-medical">
+              <i class="fa-solid fa-phone-volume"></i> Call Now: +91 98765 43210
+            </a>
+          </div>
+
+          <div class="hero-trust-badges">
+            <div class="trust-badge-item">
+              <div class="trust-badge-icon"><i class="fa-solid fa-user-doctor"></i></div>
+              <div>
+                <h6 class="mb-0 fw-bold">25+ Specialists</h6>
+                <small class="text-muted">Certified Medical Team</small>
+              </div>
+            </div>
+            <div class="trust-badge-item">
+              <div class="trust-badge-icon"><i class="fa-solid fa-truck-medical"></i></div>
+              <div>
+                <h6 class="mb-0 fw-bold">24/7 Emergency</h6>
+                <small class="text-muted">Immediate Medical Aid</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-animate="fade-right">
+          <div class="hero-image-wrapper">
+            <img src="images/hero.png" alt="Shiva Ji Clinic Healthcare Medical Team" class="hero-main-img img-fluid">
+            <div class="hero-floating-card">
+              <div class="icon-box">
+                <i class="fa-solid fa-shield-heart"></i>
+              </div>
+              <div>
+                <h6>99.8% Patient Care Rating</h6>
+                <p>Over 15,000+ Happy Patients</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features-section pb-5" id="featuresSection">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-animate="fade-up">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-user-doctor"></i>
+            </div>
+            <h4>Experienced Doctors</h4>
+            <p>Our medical team comprises specialists with decades of clinical experience across premier institutions.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-animate="fade-up">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-truck-medical"></i>
+            </div>
+            <h4>Emergency Care</h4>
+            <p>24/7 emergency response, intensive monitoring, and immediate triage for critical healthcare situations.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-animate="fade-up">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-microscope"></i>
+            </div>
+            <h4>Modern Equipment</h4>
+            <p>Equipped with state-of-the-art diagnostic imaging, pathology lab instrumentation, and sterile facilities.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-animate="fade-up">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-face-smile"></i>
+            </div>
+            <h4>Patient Satisfaction</h4>
+            <p>We emphasize empathy, clear diagnosis, and affordable treatment plans designed around patient comfort.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW SECTION -->
+  <section class="section-padding bg-soft" id="aboutPreview">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-animate="fade-left">
+          <div class="about-preview-img-grid">
+            <img src="images/gallery/clinic1.png" alt="Shiva Ji Clinic Interior Lounge" class="about-main-photo img-fluid">
+            <div class="about-experience-badge">
+              <h3>12+</h3>
+              <span>Years of Clinical Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-animate="fade-right">
+          <span class="badge-pill-custom">
+            <i class="fa-solid fa-circle-info"></i> About Shiva Ji Clinic
+          </span>
+          <h2 class="display-6 fw-bold mb-4">
+            Compassionate Medical Care Rooted in Trust & Integrity
+          </h2>
+          <p class="text-muted mb-4 fs-6">
+            Founded with the mission to make multi-specialty healthcare accessible to every household, <strong>Shiva Ji Clinic</strong> has become a cornerstone of community wellness. We uphold strict hygiene standards and transparent treatment practices.
+          </p>
+
+          <ul class="about-highlight-list mb-4">
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Fully sanitized outpatient and inpatient diagnostic facilities</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Affordable consultation fees and transparent package pricing</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Comprehensive family health checkups and preventive medicine</span>
+            </li>
+          </ul>
+
+          <a href="about.html" class="btn btn-custom btn-primary-medical">
+            <span>Read More About Us</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR SERVICES SECTION -->
+  <section class="section-padding" id="ourServices">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-7 section-header" data-animate="fade-up">
+          <span class="badge-pill-custom">
+            <i class="fa-solid fa-notes-medical"></i> Our Specialties
+          </span>
+          <h2 class="display-6 fw-bold">Comprehensive Medical Services</h2>
+          <p class="text-muted">
+            We offer specialized diagnosis, preventive care, and surgical consultations across six primary medical disciplines.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Service 1: General Medicine -->
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="service-card">
+            <div class="service-icon-box">
+              <img src="images/services/general-medicine.svg" alt="General Medicine">
+            </div>
+            <h4>General Medicine</h4>
+            <p>Comprehensive primary care, fever diagnosis, chronic disease management (diabetes, hypertension), and seasonal illnesses.</p>
+            <div class="service-card-footer">
+              <a href="services.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="btn btn-sm btn-outline-medical rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-book-service="General Medicine">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2: Child Care / Pediatrics -->
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="service-card">
+            <div class="service-icon-box">
+              <img src="images/services/pediatrics.svg" alt="Child Care Pediatrics">
+            </div>
+            <h4>Child Care (Pediatrics)</h4>
+            <p>Dedicated infant immunization, newborn developmental tracking, pediatric nutrition, and gentle care for children of all ages.</p>
+            <div class="service-card-footer">
+              <a href="services.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="btn btn-sm btn-outline-medical rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-book-service="Pediatrics">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3: Women's Health / Gynecology -->
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="service-card">
+            <div class="service-icon-box">
+              <img src="images/services/gynecology.svg" alt="Womens Health Gynecology">
+            </div>
+            <h4>Women's Health</h4>
+            <p>Complete maternal healthcare, prenatal screening, fertility consultation, gynecological checkups, and wellness packages.</p>
+            <div class="service-card-footer">
+              <a href="services.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="btn btn-sm btn-outline-medical rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-book-service="Gynecology">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 4: Orthopedic Care -->
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="service-card">
+            <div class="service-icon-box">
+              <img src="images/services/orthopedics.svg" alt="Orthopedic Care">
+            </div>
+            <h4>Orthopedic Care</h4>
+            <p>Bone and joint pain therapy, arthritis care, sports injury rehabilitation, fracture support, and posture corrections.</p>
+            <div class="service-card-footer">
+              <a href="services.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="btn btn-sm btn-outline-medical rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-book-service="Orthopedics">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 5: Dental Care -->
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="service-card">
+            <div class="service-icon-box">
+              <img src="images/services/dental.svg" alt="Dental Care">
+            </div>
+            <h4>Dental Care</h4>
+            <p>Painless root canal therapy, digital tooth scaling, orthodontic aligners, pediatric dentistry, and cosmetic restorations.</p>
+            <div class="service-card-footer">
+              <a href="services.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="btn btn-sm btn-outline-medical rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-book-service="Dental Care">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 6: Complete Health Checkup -->
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="service-card">
+            <div class="service-icon-box">
+              <img src="images/services/checkup.svg" alt="Complete Health Checkup">
+            </div>
+            <h4>Health Checkup</h4>
+            <p>Comprehensive preventive full-body screening profiles including lipid panels, liver function, ECG, and blood sugar tests.</p>
+            <div class="service-card-footer">
+              <a href="services.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="btn btn-sm btn-outline-medical rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-book-service="Health Checkup">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTOR PREVIEW SECTION -->
+  <section class="section-padding bg-soft" id="doctorPreview">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-7 section-header" data-animate="fade-up">
+          <span class="badge-pill-custom">
+            <i class="fa-solid fa-user-md"></i> Our Expert Doctors
+          </span>
+          <h2 class="display-6 fw-bold">Meet Our Specialist Physicians</h2>
+          <p class="text-muted">
+            Dedicated professionals committed to clinical excellence and personalized patient care.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Doctor 1 -->
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="doctor-card">
+            <div class="doctor-img-wrapper">
+              <span class="doctor-specialty-badge">General Medicine</span>
+              <img src="images/doctors/dr1.png" alt="Dr. Rajesh Sharma">
+            </div>
+            <div class="doctor-info">
+              <h4>Dr. Rajesh Sharma</h4>
+              <span class="doctor-qualification">MBBS, MD - General Medicine (AIIMS)</span>
+              <div class="doctor-experience">
+                <i class="fa-solid fa-award text-success-green"></i>
+                <span>18+ Years Experience</span>
+              </div>
+              <div class="doctor-timing-badge">
+                <i class="fa-regular fa-clock text-primary-blue"></i>
+                <span>Mon-Sat: 09:00 AM - 02:00 PM</span>
+              </div>
+              <button class="btn btn-custom btn-primary-medical w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-book-doctor="Dr. Rajesh Sharma" data-book-specialty="General Medicine">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 2 -->
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="doctor-card">
+            <div class="doctor-img-wrapper">
+              <span class="doctor-specialty-badge">Pediatrics</span>
+              <img src="images/doctors/dr2.png" alt="Dr. Priya Nair">
+            </div>
+            <div class="doctor-info">
+              <h4>Dr. Priya Nair</h4>
+              <span class="doctor-qualification">MBBS, MD - Pediatrics</span>
+              <div class="doctor-experience">
+                <i class="fa-solid fa-award text-success-green"></i>
+                <span>12+ Years Experience</span>
+              </div>
+              <div class="doctor-timing-badge">
+                <i class="fa-regular fa-clock text-primary-blue"></i>
+                <span>Mon-Sat: 10:00 AM - 04:00 PM</span>
+              </div>
+              <button class="btn btn-custom btn-primary-medical w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-book-doctor="Dr. Priya Nair" data-book-specialty="Pediatrics">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 3 -->
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="doctor-card">
+            <div class="doctor-img-wrapper">
+              <span class="doctor-specialty-badge">Orthopedic Care</span>
+              <img src="images/doctors/dr3.svg" alt="Dr. Vikram Singh">
+            </div>
+            <div class="doctor-info">
+              <h4>Dr. Vikram Singh</h4>
+              <span class="doctor-qualification">MBBS, MS - Orthopedics</span>
+              <div class="doctor-experience">
+                <i class="fa-solid fa-award text-success-green"></i>
+                <span>15+ Years Experience</span>
+              </div>
+              <div class="doctor-timing-badge">
+                <i class="fa-regular fa-clock text-primary-blue"></i>
+                <span>Mon-Fri: 04:00 PM - 08:00 PM</span>
+              </div>
+              <button class="btn btn-custom btn-primary-medical w-100" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-book-doctor="Dr. Vikram Singh" data-book-specialty="Orthopedics">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="doctors.html" class="btn btn-custom btn-outline-medical">
+          View All Specialists <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US SECTION -->
+  <section class="section-padding" id="whyChooseUs">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5" data-animate="fade-left">
+          <span class="badge-pill-custom">
+            <i class="fa-solid fa-shield-halved"></i> Why Choose Shiva Ji Clinic
+          </span>
+          <h2 class="display-6 fw-bold mb-4">
+            Setting the Benchmark for Trustworthy & Hygienic Healthcare
+          </h2>
+          <p class="text-muted mb-4">
+            We believe healthcare should never be compromised. From accurate diagnosis to follow-up support, our clinical protocol revolves entirely around patient safety and convenience.
+          </p>
+          <a href="contact.html" class="btn btn-custom btn-green-medical">
+            <span>Contact Our Clinic</span> <i class="fa-solid fa-comment-medical"></i>
+          </a>
+        </div>
+
+        <div class="col-lg-7" data-animate="fade-right">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="why-choose-box">
+                <div class="why-choose-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                <h4 class="h5 fw-bold">Qualified Doctors</h4>
+                <p class="text-muted mb-0 fs-6">Every doctor on board holds advanced degrees and undergoes continuous training in modern medical practices.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="why-choose-box">
+                <div class="why-choose-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                <h4 class="h5 fw-bold">Affordable Treatment</h4>
+                <p class="text-muted mb-0 fs-6">Reasonable consultation charges and comprehensive diagnostic pricing without hidden fees.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="why-choose-box">
+                <div class="why-choose-icon"><i class="fa-solid fa-pump-medical"></i></div>
+                <h4 class="h5 fw-bold">Hygienic Environment</h4>
+                <p class="text-muted mb-0 fs-6">Hospital-grade air filtration, sterilized treatment chairs, and daily sanitization protocols.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="why-choose-box">
+                <div class="why-choose-icon"><i class="fa-solid fa-heart-circle-check"></i></div>
+                <h4 class="h5 fw-bold">Patient First Approach</h4>
+                <p class="text-muted mb-0 fs-6">Empathic listening, clear explanations of health conditions, and minimal waiting room delays.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="section-padding bg-soft" id="testimonialsSection">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-7 section-header" data-animate="fade-up">
+          <span class="badge-pill-custom">
+            <i class="fa-solid fa-comments"></i> Patient Testimonials
+          </span>
+          <h2 class="display-6 fw-bold">What Our Patients Say</h2>
+          <p class="text-muted">
+            Read stories from individuals and families treated at Shiva Ji Clinic.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Shiva Ji Clinic treated my elderly father with tremendous respect and accurate diagnosis. Dr. Rajesh Sharma explained every test clearly. Highly recommended!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RG</div>
+              <div class="author-info">
+                <h6>Ramesh Gupta</h6>
+                <span>Civil Lines Patient</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-quote">
+              "The pediatric wing and Dr. Priya Nair are lifesavers. My 4-year-old daughter felt completely at ease during her checkup. The clinic is spotless and welcoming."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#10B981;">SK</div>
+              <div class="author-info">
+                <h6>Sneha Kulkarni</h6>
+                <span>Mother of 2, New Delhi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-animate="fade-up">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Very affordable rates compared to large corporate hospitals without compromising on quality or hygiene. Their dental checkup package is fantastic value."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#1E62D8;">AV</div>
+              <div class="author-info">
+                <h6>Amit Verma</h6>
+                <span>Regular Health Checkup Patient</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION (CTA) SECTION -->
+  <section class="section-padding" id="ctaSection">
+    <div class="container">
+      <div class="cta-medical-section" data-animate="zoom-in">
+        <div class="row align-items-center justify-content-between g-4">
+          <div class="col-lg-8">
+            <h2>Need Medical Help? We Are Here For You 24/7</h2>
+            <p class="mb-0">
+              Don’t wait when it comes to your family’s health. Schedule an appointment online or call our emergency desk for immediate assistance.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <button type="button" class="btn btn-custom btn-white-medical mb-2 mb-sm-0 me-sm-2" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+              <i class="fa-solid fa-calendar-check"></i> Book Appointment
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-clinic">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand text-white mb-3 d-inline-flex" href="index.html">
+            <div class="brand-logo-icon">
+              <i class="fa-solid fa-hospital-user"></i>
+            </div>
+            <div class="text-white">
+              Shiva Ji <span class="brand-text-accent">Clinic</span>
+            </div>
+          </a>
+          <p class="mt-2 text-white-50">
+            Shiva Ji Clinic provides complete multi-specialty healthcare, modern laboratory diagnostics, and compassionate family medicine.
+          </p>
+          <div class="topbar-social mt-3">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right text-success-green"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Services</a></li>
+            <li><a href="doctors.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Doctors</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5>Our Specialties</h5>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> General Medicine</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Child Care (Pediatrics)</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Women's Health</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Orthopedic Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Dental Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Full Health Checkup</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5>Contact Details</h5>
+          <ul class="footer-links">
+            <li class="d-flex gap-2 text-white-50">
+              <i class="fa-solid fa-location-dot text-success-green mt-1"></i>
+              <span>Civil Lines, MG Road, Opposite Metro Station, New Delhi, 110054</span>
+            </li>
+            <li class="d-flex gap-2 text-white-50">
+              <i class="fa-solid fa-phone text-success-green mt-1"></i>
+              <span>+91 98765 43210</span>
+            </li>
+            <li class="d-flex gap-2 text-white-50">
+              <i class="fa-solid fa-envelope text-success-green mt-1"></i>
+              <span>info@shivajiclinic.in</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-md-start">
+            &copy; 2026 <strong>Shiva Ji Clinic</strong>. All Rights Reserved.
+          </div>
+          <div class="col-md-6 text-md-end text-white-50">
+            Package: Basic Website (₹9,999) | Designed with Excellence
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WIDGETS -->
+  <div class="floating-widgets">
+    <a href="https://wa.me/919876543210" target="_blank" class="floating-btn floating-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="tel:+919876543210" class="floating-btn floating-call" title="Emergency Hotline" aria-label="Call Now">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+    <button type="button" class="floating-btn floating-top" id="scrollTopBtn" title="Back to top" aria-label="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- APPOINTMENT BOOKING MODAL -->
+  <div class="modal fade" id="appointmentModal" tabindex="-1" aria-labelledby="appointmentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="modal-header bg-navy text-white px-4 py-3">
+          <h5 class="modal-title fw-bold" id="appointmentModalLabel">
+            <i class="fa-regular fa-calendar-check text-success-green me-2"></i> Book Online Appointment
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form id="appointmentBookingForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="patientName" class="form-label fw-semibold">Patient Full Name <span class="text-danger">*</span></label>
+                <input type="text" class="form-control form-control-custom" id="patientName" placeholder="e.g. Rahul Sharma" required>
+              </div>
+              <div class="col-md-6">
+                <label for="patientPhone" class="form-label fw-semibold">Mobile Number <span class="text-danger">*</span></label>
+                <input type="tel" class="form-control form-control-custom" id="patientPhone" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="col-md-6">
+                <label for="modalDepartmentSelect" class="form-label fw-semibold">Select Department</label>
+                <select class="form-select form-control-custom" id="modalDepartmentSelect">
+                  <option value="General Medicine">General Medicine</option>
+                  <option value="Pediatrics">Child Care (Pediatrics)</option>
+                  <option value="Gynecology">Women's Health (Gynecology)</option>
+                  <option value="Orthopedics">Orthopedic Care</option>
+                  <option value="Dental Care">Dental Care</option>
+                  <option value="Health Checkup">Health Checkup</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="modalDoctorSelect" class="form-label fw-semibold">Select Doctor</label>
+                <select class="form-select form-control-custom" id="modalDoctorSelect">
+                  <option value="Dr. Rajesh Sharma">Dr. Rajesh Sharma (General Medicine)</option>
+                  <option value="Dr. Priya Nair">Dr. Priya Nair (Pediatrics)</option>
+                  <option value="Dr. Vikram Singh">Dr. Vikram Singh (Orthopedics)</option>
+                  <option value="Dr. Ananya Verma">Dr. Ananya Verma (Dental Care)</option>
+                  <option value="Any Available Specialist">Any Available Specialist</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="appointmentDate" class="form-label fw-semibold">Preferred Date <span class="text-danger">*</span></label>
+                <input type="date" class="form-control form-control-custom" id="appointmentDate" required>
+              </div>
+              <div class="col-md-6">
+                <label for="appointmentTime" class="form-label fw-semibold">Preferred Time Slot</label>
+                <select class="form-select form-control-custom" id="appointmentTime">
+                  <option value="Morning (09:00 AM - 12:00 PM)">Morning (09:00 AM - 12:00 PM)</option>
+                  <option value="Afternoon (12:00 PM - 03:00 PM)">Afternoon (12:00 PM - 03:00 PM)</option>
+                  <option value="Evening (04:00 PM - 08:00 PM)">Evening (04:00 PM - 08:00 PM)</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="patientSymptoms" class="form-label fw-semibold">Symptoms / Notes (Optional)</label>
+                <textarea class="form-control form-control-custom" id="patientSymptoms" rows="2" placeholder="Briefly describe your symptoms or reason for visit..."></textarea>
+              </div>
+            </div>
+            <div class="d-flex justify-content-end gap-2 mt-4">
+              <button type="button" class="btn btn-outline-secondary rounded-pill px-4" data-bs-dismiss="modal">Cancel</button>
+              <button type="submit" class="btn btn-custom btn-primary-medical">Confirm Appointment</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUCCESS CONFIRMATION MODAL -->
+  <div class="modal fade" id="appointmentSuccessModal" tabindex="-1" aria-labelledby="appointmentSuccessLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg text-center p-4 rounded-4">
+        <div class="modal-body">
+          <div class="mb-3 text-success-green" style="font-size: 4rem;">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <h4 class="fw-bold text-dark mb-2">Appointment Requested!</h4>
+          <p class="text-muted mb-4">
+            Thank you, <strong id="confirmPatientName"></strong>. Your appointment with <strong id="confirmDoctorName"></strong> for <strong id="confirmApptDate"></strong> has been submitted. Our front desk staff will call/SMS you shortly to confirm your token.
+          </p>
+          <button type="button" class="btn btn-custom btn-green-medical w-100" data-bs-dismiss="modal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery & Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g_general-medicine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D4C92"/>
+      <stop offset="100%" stop-color="#1E62D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="24" fill="url(#g_general-medicine)"/>
+  
+        <circle cx="100" cy="90" r="38" fill="rgba(255,255,255,0.15)"/>
+        <path d="M90 70 h20 v15 h15 v20 h-15 v15 h-20 v-15 h-15 v-20 h15 z" fill="#FFFFFF"/>
+        <circle cx="140" cy="130" r="18" fill="#10B981"/>
+        <path d="M133 130 l5 5 l10 -10" stroke="#FFF" stroke-width="3" fill="none"/>
+    
+</svg>

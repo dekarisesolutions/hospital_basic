@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Shiva Ji Clinic - Location & Appointments</title>
+  <meta name="description" content="Contact Shiva Ji Clinic for doctor appointments, emergency assistance, laboratory diagnostic inquiries, working hours, and clinic location map.">
+  <meta name="keywords" content="Shiva Ji Clinic contact, phone number, MG road hospital address, appointment booking, clinic working hours">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar d-none d-lg-block">
+    <div class="container topbar-content">
+      <div class="topbar-info">
+        <span><i class="fa-solid fa-phone"></i> Emergency Hotline: <strong>+91 98765 43210</strong></span>
+        <span><i class="fa-solid fa-clock"></i> Working Hours: Mon - Sat: 8:00 AM - 9:00 PM | Sun: Emergency Only</span>
+        <span><i class="fa-solid fa-location-dot"></i> Civil Lines, MG Road, New Delhi</span>
+      </div>
+      <div class="topbar-social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-clinic" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="brand-logo-icon">
+          <i class="fa-solid fa-hospital-user"></i>
+        </div>
+        <div>
+          Shiva Ji <span class="brand-text-accent">Clinic</span>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="doctors.html">Doctors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <button type="button" class="btn btn-custom btn-primary-medical" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+              <i class="fa-regular fa-calendar-check"></i> Book Appointment
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO BANNER -->
+  <section class="page-hero-banner">
+    <div class="container">
+      <h1>Contact Shiva Ji Clinic</h1>
+      <div class="breadcrumb-custom">
+        <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <span>/</span>
+        <span class="active">Contact Us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT DETAILS CARDS -->
+  <section class="section-padding pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Address Card -->
+        <div class="col-md-6 col-lg-3" data-animate="fade-up">
+          <div class="contact-info-card">
+            <div class="contact-icon-wrapper">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <h4 class="h5 fw-bold mb-2">Clinic Address</h4>
+            <p class="text-muted mb-0 fs-6">
+              Civil Lines, MG Road, Opposite Metro Station, New Delhi, 110054
+            </p>
+          </div>
+        </div>
+
+        <!-- Phone Card -->
+        <div class="col-md-6 col-lg-3" data-animate="fade-up">
+          <div class="contact-info-card">
+            <div class="contact-icon-wrapper" style="background: rgba(13, 76, 146, 0.1); color: var(--primary-blue);">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <h4 class="h5 fw-bold mb-2">Phone & Emergency</h4>
+            <p class="text-muted mb-1 fs-6">
+              <strong>Emergency:</strong> +91 98765 43210
+            </p>
+            <p class="text-muted mb-0 fs-6">
+              <strong>Reception Desk:</strong> +91 11 2345 6789
+            </p>
+          </div>
+        </div>
+
+        <!-- Email Card -->
+        <div class="col-md-6 col-lg-3" data-animate="fade-up">
+          <div class="contact-info-card">
+            <div class="contact-icon-wrapper">
+              <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <h4 class="h5 fw-bold mb-2">Email Address</h4>
+            <p class="text-muted mb-1 fs-6">
+              <strong>Appointments:</strong> appointments@shivajiclinic.in
+            </p>
+            <p class="text-muted mb-0 fs-6">
+              <strong>Support:</strong> info@shivajiclinic.in
+            </p>
+          </div>
+        </div>
+
+        <!-- Working Hours Card -->
+        <div class="col-md-6 col-lg-3" data-animate="fade-up">
+          <div class="contact-info-card">
+            <div class="contact-icon-wrapper" style="background: rgba(13, 76, 146, 0.1); color: var(--primary-blue);">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <h4 class="h5 fw-bold mb-2">Working Hours</h4>
+            <p class="text-muted mb-1 fs-6">
+              <strong>Mon - Sat:</strong> 08:00 AM - 09:00 PM
+            </p>
+            <p class="text-muted mb-0 fs-6">
+              <strong>Sunday:</strong> 24/7 Emergency Wing Only
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM & GOOGLE MAP SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <!-- Contact Form -->
+        <div class="col-lg-6" data-animate="fade-left">
+          <div class="contact-form-box">
+            <span class="badge-pill-custom mb-3">
+              <i class="fa-solid fa-comment-medical"></i> Send Us A Message
+            </span>
+            <h3 class="fw-bold mb-3">Have a Medical Inquiry?</h3>
+            <p class="text-muted mb-4">
+              Fill out the form below and our clinic reception team will get in touch with you within 30 minutes.
+            </p>
+
+            <form id="contactClinicForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contactName" class="form-label fw-semibold">Your Full Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control form-control-custom" id="contactName" placeholder="e.g. Ramesh Kumar" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="contactPhone" class="form-label fw-semibold">Mobile Number <span class="text-danger">*</span></label>
+                  <input type="tel" class="form-control form-control-custom" id="contactPhone" placeholder="+91 98765 43210" required>
+                </div>
+                <div class="col-12">
+                  <label for="contactEmail" class="form-label fw-semibold">Email Address</label>
+                  <input type="email" class="form-control form-control-custom" id="contactEmail" placeholder="e.g. ramesh@example.com">
+                </div>
+                <div class="col-12">
+                  <label for="contactMessage" class="form-label fw-semibold">Your Message / Question <span class="text-danger">*</span></label>
+                  <textarea class="form-control form-control-custom" id="contactMessage" rows="4" placeholder="Describe your inquiry or requested appointment timing..." required></textarea>
+                </div>
+                <div class="col-12 pt-2">
+                  <button type="submit" class="btn btn-custom btn-primary-medical w-100">
+                    <i class="fa-solid fa-paper-plane"></i> Send Inquiry Now
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Google Map Embed -->
+        <div class="col-lg-6" data-animate="fade-right">
+          <div class="rounded-4 overflow-hidden shadow-lg border" style="height: 520px;">
+            <iframe
+              title="Shiva Ji Clinic Location Map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.913490795246!2d77.2200!3d28.6650!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd123456789%3A0x123456789abcdef!2sCivil%20Lines%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREQUENTLY ASKED QUESTIONS (FAQ ACCORDION) -->
+  <section class="section-padding bg-soft">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-7 section-header" data-animate="fade-up">
+          <span class="badge-pill-custom">
+            <i class="fa-solid fa-circle-question"></i> Patient FAQ
+          </span>
+          <h2 class="display-6 fw-bold">Frequently Asked Questions</h2>
+          <p class="text-muted">Quick answers to common questions about clinic appointments and billing.</p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-animate="fade-up">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item border-0 mb-3 rounded-3 shadow-sm overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                  How can I book an appointment with a specialist doctor?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  You can easily book an online appointment by clicking the <strong>"Book Appointment"</strong> button at the top of any page or calling our reception hotline at <strong>+91 98765 43210</strong>. Walk-in consultations are also available subject to doctor schedules.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-3 rounded-3 shadow-sm overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                  Is emergency care available 24/7 at Shiva Ji Clinic?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Yes, our Emergency Wing operates 24 hours a day, 7 days a week, including Sundays and public holidays, staffed by emergency physicians and critical care nurses.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-3 rounded-3 shadow-sm overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                  Are diagnostic laboratory tests performed in-house?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Yes, Shiva Ji Clinic features a computerized, fully automated pathology laboratory that processes blood, urine, biochemistry, and microbiology samples with rapid turnaround times.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0 rounded-3 shadow-sm overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                  Do you accept cashless health insurance policies?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  We provide itemized, GST-compliant medical invoices and diagnostic reports suitable for reimbursement across all major health insurance providers.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-clinic">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand text-white mb-3 d-inline-flex" href="index.html">
+            <div class="brand-logo-icon">
+              <i class="fa-solid fa-hospital-user"></i>
+            </div>
+            <div class="text-white">
+              Shiva Ji <span class="brand-text-accent">Clinic</span>
+            </div>
+          </a>
+          <p class="mt-2 text-white-50">
+            Shiva Ji Clinic provides complete multi-specialty healthcare, modern laboratory diagnostics, and compassionate family medicine.
+          </p>
+          <div class="topbar-social mt-3">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right text-success-green"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Services</a></li>
+            <li><a href="doctors.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Doctors</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5>Our Specialties</h5>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> General Medicine</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Child Care (Pediatrics)</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Women's Health</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Orthopedic Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Dental Care</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-success-green"></i> Full Health Checkup</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5>Contact Details</h5>
+          <ul class="footer-links">
+            <li class="d-flex gap-2 text-white-50">
+              <i class="fa-solid fa-location-dot text-success-green mt-1"></i>
+              <span>Civil Lines, MG Road, Opposite Metro Station, New Delhi, 110054</span>
+            </li>
+            <li class="d-flex gap-2 text-white-50">
+              <i class="fa-solid fa-phone text-success-green mt-1"></i>
+              <span>+91 98765 43210</span>
+            </li>
+            <li class="d-flex gap-2 text-white-50">
+              <i class="fa-solid fa-envelope text-success-green mt-1"></i>
+              <span>info@shivajiclinic.in</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-md-start">
+            &copy; 2026 <strong>Shiva Ji Clinic</strong>. All Rights Reserved.
+          </div>
+          <div class="col-md-6 text-md-end text-white-50">
+            Package: Basic Website (₹9,999) | Designed with Excellence
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WIDGETS -->
+  <div class="floating-widgets">
+    <a href="https://wa.me/919876543210" target="_blank" class="floating-btn floating-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="tel:+919876543210" class="floating-btn floating-call" title="Emergency Hotline" aria-label="Call Now">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+    <button type="button" class="floating-btn floating-top" id="scrollTopBtn" title="Back to top" aria-label="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- APPOINTMENT BOOKING MODAL -->
+  <div class="modal fade" id="appointmentModal" tabindex="-1" aria-labelledby="appointmentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="modal-header bg-navy text-white px-4 py-3">
+          <h5 class="modal-title fw-bold" id="appointmentModalLabel">
+            <i class="fa-regular fa-calendar-check text-success-green me-2"></i> Book Online Appointment
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form id="appointmentBookingForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="patientName" class="form-label fw-semibold">Patient Full Name <span class="text-danger">*</span></label>
+                <input type="text" class="form-control form-control-custom" id="patientName" placeholder="e.g. Rahul Sharma" required>
+              </div>
+              <div class="col-md-6">
+                <label for="patientPhone" class="form-label fw-semibold">Mobile Number <span class="text-danger">*</span></label>
+                <input type="tel" class="form-control form-control-custom" id="patientPhone" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="col-md-6">
+                <label for="modalDepartmentSelect" class="form-label fw-semibold">Select Department</label>
+                <select class="form-select form-control-custom" id="modalDepartmentSelect">
+                  <option value="General Medicine">General Medicine</option>
+                  <option value="Pediatrics">Child Care (Pediatrics)</option>
+                  <option value="Gynecology">Women's Health (Gynecology)</option>
+                  <option value="Orthopedics">Orthopedic Care</option>
+                  <option value="Dental Care">Dental Care</option>
+                  <option value="Health Checkup">Health Checkup</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="modalDoctorSelect" class="form-label fw-semibold">Select Doctor</label>
+                <select class="form-select form-control-custom" id="modalDoctorSelect">
+                  <option value="Dr. Rajesh Sharma">Dr. Rajesh Sharma (General Medicine)</option>
+                  <option value="Dr. Priya Nair">Dr. Priya Nair (Pediatrics)</option>
+                  <option value="Dr. Vikram Singh">Dr. Vikram Singh (Orthopedics)</option>
+                  <option value="Dr. Ananya Verma">Dr. Ananya Verma (Dental Care)</option>
+                  <option value="Any Available Specialist">Any Available Specialist</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="appointmentDate" class="form-label fw-semibold">Preferred Date <span class="text-danger">*</span></label>
+                <input type="date" class="form-control form-control-custom" id="appointmentDate" required>
+              </div>
+              <div class="col-md-6">
+                <label for="appointmentTime" class="form-label fw-semibold">Preferred Time Slot</label>
+                <select class="form-select form-control-custom" id="appointmentTime">
+                  <option value="Morning (09:00 AM - 12:00 PM)">Morning (09:00 AM - 12:00 PM)</option>
+                  <option value="Afternoon (12:00 PM - 03:00 PM)">Afternoon (12:00 PM - 03:00 PM)</option>
+                  <option value="Evening (04:00 PM - 08:00 PM)">Evening (04:00 PM - 08:00 PM)</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="patientSymptoms" class="form-label fw-semibold">Symptoms / Notes (Optional)</label>
+                <textarea class="form-control form-control-custom" id="patientSymptoms" rows="2" placeholder="Briefly describe your symptoms or reason for visit..."></textarea>
+              </div>
+            </div>
+            <div class="d-flex justify-content-end gap-2 mt-4">
+              <button type="button" class="btn btn-outline-secondary rounded-pill px-4" data-bs-dismiss="modal">Cancel</button>
+              <button type="submit" class="btn btn-custom btn-primary-medical">Confirm Appointment</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUCCESS CONFIRMATION MODAL -->
+  <div class="modal fade" id="appointmentSuccessModal" tabindex="-1" aria-labelledby="appointmentSuccessLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg text-center p-4 rounded-4">
+        <div class="modal-body">
+          <div class="mb-3 text-success-green" style="font-size: 4rem;">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <h4 class="fw-bold text-dark mb-2">Appointment Requested!</h4>
+          <p class="text-muted mb-4">
+            Thank you, <strong id="confirmPatientName"></strong>. Your appointment with <strong id="confirmDoctorName"></strong> for <strong id="confirmApptDate"></strong> has been submitted. Our front desk staff will call/SMS you shortly to confirm your token.
+          </p>
+          <button type="button" class="btn btn-custom btn-green-medical w-100" data-bs-dismiss="modal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery & Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
